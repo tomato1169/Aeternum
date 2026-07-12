@@ -1,0 +1,15 @@
+name: Aeternum
+version: '1.0-SNAPSHOT'
+main: aeternum.Aeternum
+api-version: '1.21'
+provides:
+  - "aeternum.mobs.NMSR"
+commands:
+  lags: { }
+  setlevel: { }
+  grant: { }
+  dungeon: { }
+  enchant: { }
+
+
+

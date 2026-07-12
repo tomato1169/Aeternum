@@ -1,0 +1,16 @@
+
+.gradle/
+build/
+gradle/
+gradlew
+gradlew.bat
+
+
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+.DS_Store
+*.log
