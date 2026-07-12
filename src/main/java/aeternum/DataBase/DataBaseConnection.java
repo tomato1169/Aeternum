@@ -13,7 +13,7 @@ public class DataBaseConnection {
 
     private final HikariDataSource dataSource;
 
-    private static final String USERNAME = "смсмсчм";
+    private static final String USERNAME = "";
     private static final String PASSWORD = "";
     private static final String JDBC_URL = "";
     private static final long CONNECTION_TIMEOUT = 500_000L;
